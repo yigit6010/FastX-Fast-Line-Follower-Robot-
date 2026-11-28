@@ -27,4 +27,6 @@ Suitable with MEB Robot Race
    
 ---- 3s battery 
 
- 
+/*\ custom sensor parts /*\
+
+ https://oshwlab.com/bicicleta11/line-follower-16-sensors-array
